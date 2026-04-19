@@ -1,0 +1,94 @@
+[
+    {
+        "id": 1,
+        "titulo": "Vel",
+        "categoria": "Packaging",
+        "portada": "assets/img/proyectos/p1/portada.jpg",
+        "galeria": [
+            "assets/img/proyectos/p1/portada.jpg",
+            "assets/img/proyectos/p1/foto 1.jpg",
+            "assets/img/proyectos/p1/foto 2.jpg",
+            "assets/img/proyectos/p1/foto 3.jpg",
+            "assets/img/proyectos/p1/foto 4.jpg",
+            "assets/img/proyectos/p1/boceto 1.png",
+            "assets/img/proyectos/p1/boceto 2.jpg",
+            "assets/img/proyectos/p1/boceto 3.jpg",
+            "assets/img/proyectos/p1/boceto 4.jpg"
+        ],
+        "descripcion": "Proyecto finalista (7ª posición) en el certamen nacional Etiqueta News Awards 2021. \n\nEl concepto nace de la abstracción orgánica, utilizando manchas de tinta china y acuarela metalizada dorada para crear un contraste elegante sobre el vidrio. El nombre 'Vel', caligrafiado a mano con plumilla, evoca la libertad de los parajes rurales, contrastando con la modernidad de la tipografía Yu Gothic.\n\nDetalles técnicos: \n• Impresión Offset en papel texturizado de acuarela.\n• Tintas planas: Pantone Black 3 C y Pantone 871 C (Dorado).\n• Dimensiones: Frontal 9x11cm / Trasera 6,5x10cm."
+    },
+    {
+        "id": 2,
+        "titulo": "Etiquetas de vino",
+        "categoria": "Packaging",
+        "portada": "assets/img/proyectos/p2/portada.jpg",
+        "galeria": [
+            "assets/img/proyectos/p2/foto 1.jpg",
+            "assets/img/proyectos/p2/foto 2.jpg",
+            "assets/img/proyectos/p2/foto 3.jpg",
+            "assets/img/proyectos/p2/boceto 1.jpg",
+            "assets/img/proyectos/p2/boceto 2.jpg",
+            "assets/img/proyectos/p2/boceto 3.jpg"
+        ],
+        "descripcion": "Una exploración artística y conceptual que fusiona el packaging con la ilustración tradicional. \n\nEl diseño de la etiqueta es una metáfora visual: la propia forma de la etiqueta evoca una copa de vino que se llena en el momento de servir. \n\nInspirado en el concepto orgánico de Vel, este proyecto de dibujo amplía la serie con etiquetas para vinos tinto, rosado y blanco. \n\nTécnica: Lápices de colores y lápices acuarelables, jugando con la transparencia y el degradado para lograr un acabado evocador, donde la uva se funde con el líquido."
+    },
+    {
+        "id": 3,
+        "titulo": "Packaging para Cata la lata",
+        "categoria": "Packaging",
+        "portada": "assets/img/proyectos/p3/portada.jpg",
+        "galeria": [
+            "assets/img/proyectos/p3/portada.jpg",
+            "assets/img/proyectos/p3/foto 1.jpg",
+            "assets/img/proyectos/p3/foto 2.jpg",
+            "assets/img/proyectos/p3/packaging 1.jpg",
+            "assets/img/proyectos/p3/packaging 2.jpg",
+            "assets/img/proyectos/p3/packaging 3.jpg"
+            
+        ],
+        "descripcion": "Proyecto de packaging conceptual para el certamen nacional 'Cata la Lata' (2022). \n\nEl diseño se rinde homenaje a la herencia artesanal del mosaico mediterráneo. La familia de productos (Sardinillas, Atún y Mejillones) se unifica mediante una retícula de teselas, donde cada referencia se identifica por un color específico y un patrón de mosaico único inspirado en el fruto del mar. \n\nEl punto diferencial reside en la arquitectura del envase: al apilar las latas, los mosaicos laterales se alinean, completando la ilustración de la tapa y creando un impacto visual único y continuo en el lineal del supermercado."
+    },
+    {
+        "id": 4,
+        "titulo": "Échos",
+        "categoria": "Branding",
+        "portada": "assets/img/proyectos/p4/portada.png",
+        "galeria": [
+            "assets/img/proyectos/p4/portada.png",
+            "assets/img/proyectos/p4/foto 1.png",
+            "assets/img/proyectos/p4/foto 2.png",
+            "assets/img/proyectos/p4/mockup 1.jpg",
+            "assets/img/proyectos/p4/mockup 2.jpg",
+            "assets/img/proyectos/p4/mockup 4.JPG",
+            "assets/img/proyectos/p4/mockup 5.JPG"
+        ],
+        "descripcion": "Diseño integral de marca para Échos, una tienda francesa especializada en la restauración artesanal de muebles con historia.\n\nEl concepto visual gira en torno a la 'segunda oportunidad' y la vida cíclica de los objetos. El símbolo nace de la abstracción de los nudos de la madera y la unión de líneas que conectan el pasado y el presente de cada pieza.\n\nLa identidad se construye sobre una paleta cromática orgánica: \n• Marrón Madera: Un tono profundo que evoca la calidez del hogar, la tierra y la materia prima artesanal.\n• Verde: Un matiz suave que simboliza la frescura de la restauración y la nueva vida del mueble.\n\nSistema tipográfico: \n• Montagu Slab: Aporta una personalidad exclusiva y robusta.\n• Lora Italic: Para un eslogan humano, artesano y cercano.\n• Nunito Sans: Para una lectura limpia, moderna y funcional."
+    },
+    {
+        "id": 5,
+        "titulo": "Jerarquía tipográfica",
+        "categoria": "Editorial",
+        "portada": "assets/img/proyectos/p5/portada.jpg",
+        "galeria": [
+            "assets/img/proyectos/p5/portada.jpg",
+            "assets/img/proyectos/p5/foto 1.jpg",
+            "assets/img/proyectos/p5/foto 2.jpg"
+        ],
+        "descripcion": "Proyecto académico centrado en la exploración de la jerarquía visual y la composición tipográfica pura. \n\nEl reto consistió en organizar una estructura de información compleja y adaptarla a dos soportes con necesidades comunicativas distintas: un póster de gran formato y un folleto A5 a doble cara. \n\nMediante el uso exclusivo de la tipografía y una paleta cromática minimalista (Blanco + Rosa flúor), se trabajó la tensión visual, el ritmo y el peso de las palabras. El resultado es un sistema donde la legibilidad y la estética conviven para guiar el ojo del espectador a través de diferentes niveles de lectura."
+    },
+    {
+        "id": 6,
+        "titulo": "Cartel Ópera Carmen",
+        "categoria": "Editorial",
+        "portada": "assets/img/proyectos/p6/portada.jpg",
+        "galeria": [
+            "assets/img/proyectos/p6/portada.jpg",
+            "assets/img/proyectos/p6/boceto 1.jpg",
+            "assets/img/proyectos/p6/boceto 2.jpg",
+            "assets/img/proyectos/p6/boceto 3.jpg",
+            "assets/img/proyectos/p6/boceto 4.jpg",
+            "assets/img/proyectos/p6/boceto 5.jpg"
+        ],
+        "descripcion": "Diseño de cartel para la ópera Carmen basado en la estética industrial de su puesta en escena. El concepto central nace de la fusión entre lo mecánico y lo orgánico, materializado en una flor construida artesanalmente con engranajes de cartulina metalizada. \n\nSiguiendo las directrices del director de la obra, el color rojo predomina como elemento icónico de la pasión y la identidad del personaje, creando un contraste vibrante con el brillo metálico de la pieza central. \n\nEn las imágenes se puede ver el proceso creativo hasta llegar al resultado final."
+    }
+]
