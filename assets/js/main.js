@@ -218,6 +218,11 @@ document.addEventListener("DOMContentLoaded", () => {
 
         // 1. FUNCIÓN PARA CERRAR 
         const cerrarModal = () => {
+            const v = modal.querySelector('video');
+            if (v) {
+                v.pause();
+                v.src = ""; // Cortamos la carga del vídeo
+            }
             gsap.to(modal, {
                 opacity: 0,
                 duration: 0.3,
@@ -253,9 +258,21 @@ document.addEventListener("DOMContentLoaded", () => {
                 document.getElementById('modal-title').innerText = proy.titulo;
                 document.getElementById('modal-category').innerText = proy.categoria;
                 document.getElementById('modal-description').innerText = proy.descripcion;
-                document.getElementById('modal-gallery').innerHTML = proy.galeria.map(foto => 
-                    `<div class="swiper-slide"><img src="${foto}"></div>`
-                ).join('');
+                document.getElementById('modal-gallery').innerHTML = proy.galeria.map(url => {
+                    if (url.toLowerCase().endsWith('.mp4')) {
+                        return `
+                            <div class="swiper-slide">
+                                <div class="video-container">
+                                    <video autoplay muted loop playsinline preload="metadata" style="width:100%; max-height:70vh; background:#000;">
+                                        <source src="${url}" type="video/mp4">
+                                        Tu navegador no soporta el vídeo.
+                                    </video>
+                                </div>
+                            </div>`;
+                    } else {
+                        return `<div class="swiper-slide"><img src="${url}"></div>`;
+                    }
+                }).join('');
                 
                 // Mostrar modal y animar
                 modal.style.display = "block";
@@ -280,6 +297,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 // Reiniciar Swiper con Autoplay
                 setTimeout(() => {
                     if (swiper) swiper.destroy(true, true);
+                    const tieneVideo = proy.galeria.some(url => url.toLowerCase().endsWith('.mp4'));
                     swiper = new Swiper('.swiper-container', {
                         loop: true,
                         autoplay: { delay: 3000, disableOnInteraction: false },
